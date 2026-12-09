@@ -1,0 +1,70 @@
+{
+  "name": "songguo",
+  "version": "1.0.0",
+  "description": "CLI, stdio MCP server, and WeChat Official Account Markdown formatter for Songguo Board (松果看板) — Chinese multi-platform creator analytics & publishing toolkit.",
+  "keywords": [
+    "songguo",
+    "songguo-board",
+    "wechat",
+    "wechat-official-account",
+    "wechat-formatter",
+    "markdown",
+    "markdown-to-wechat",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "agent-skills",
+    "creator-analytics",
+    "xiaohongshu",
+    "bilibili",
+    "douyin",
+    "cli",
+    "公众号排版",
+    "松果看板",
+    "自媒体"
+  ],
+  "homepage": "https://songguo.lzkz.top",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/co-pine/songguo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/co-pine/songguo/issues"
+  },
+  "author": "Songguo Board <https://songguo.lzkz.top>",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "songguo": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.3"
+  }
+}
