@@ -26,7 +26,7 @@
   "homepage": "https://songguo.lzkz.top",
   "repository": {
     "type": "git",
-    "url": "https://github.com/co-pine/songguo.git"
+    "url": "git+https://github.com/co-pine/songguo.git"
   },
   "bugs": {
     "url": "https://github.com/co-pine/songguo/issues"
@@ -43,7 +43,7 @@
     }
   },
   "bin": {
-    "songguo": "./dist/cli.js"
+    "songguo": "dist/cli.js"
   },
   "files": [
     "dist",
