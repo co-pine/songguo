@@ -4,6 +4,7 @@
 [![Website](https://img.shields.io/badge/Website-songguo.lzkz.top-2F6BFF?style=flat-square)](https://songguo.lzkz.top)
 [![Free Formatter](https://img.shields.io/badge/Free_Tool-WeChat_Formatter-07A35A?style=flat-square)](https://songguo.lzkz.top/tools/wechat-formatter)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-co--pine%2Fsongguo--skills-7357E8?style=flat-square)](https://github.com/co-pine/songguo-skills)
+[![Glama MCP Server](https://glama.ai/mcp/servers/co-pine/songguo/badges/score.svg)](https://glama.ai/mcp/servers/co-pine/songguo)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
 Official CLI, stdio MCP server, TypeScript SDK, and offline WeChat Official Account (微信公众号) Markdown formatter for **[Songguo Board (松果看板)](https://songguo.lzkz.top)** — the unified creator analytics dashboard and content workflow platform for WeChat Official Accounts, Xiaohongshu (小红书), Bilibili (B站), Douyin (抖音), and WeChat Channels (视频号).
@@ -129,10 +130,21 @@ Repository: [https://github.com/co-pine/songguo-skills](https://github.com/co-pi
 
 ---
 
+## Try on Glama MCP Directory
+
+You can browse `co-pine/songguo`'s MCP tools, check its quality score, or test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) on the [Glama MCP Server listing](https://glama.ai/mcp/servers/co-pine/songguo):
+
+<a href="https://glama.ai/mcp/servers/co-pine/songguo">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/co-pine/songguo/badge" alt="songguo MCP server" />
+</a>
+
+---
+
 ## Official Links (官方链接)
 
 - **Songguo Board (松果看板官网)**: [https://songguo.lzkz.top](https://songguo.lzkz.top)
 - **Free Online WeChat Formatter (公众号排版工具)**: [https://songguo.lzkz.top/tools/wechat-formatter](https://songguo.lzkz.top/tools/wechat-formatter)
+- **Multi-Platform Syndication (20 渠道图文与视频静默分发)**: [https://songguo.lzkz.top/distribute](https://songguo.lzkz.top/distribute)
 - **AI & MCP Integration (AI 接入指南)**: [https://songguo.lzkz.top/agents](https://songguo.lzkz.top/agents)
 - **Peer WeChat Monitoring (同行公众号监控)**: [https://songguo.lzkz.top/wechat-peers](https://songguo.lzkz.top/wechat-peers)
 - **Obsidian Plugin (Obsidian 自媒体看板插件)**: [https://songguo.lzkz.top/obsidian](https://songguo.lzkz.top/obsidian)
