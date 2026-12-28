@@ -6,6 +6,8 @@
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-co--pine%2Fsongguo--skills-7357E8?style=flat-square)](https://github.com/co-pine/songguo-skills)
 [![Glama MCP Server](https://glama.ai/mcp/servers/co-pine/songguo/badges/score.svg)](https://glama.ai/mcp/servers/co-pine/songguo)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-co-pine-songguo-19a51b48/badge.svg)](https://www.tensorblock.co/mcp/servers/github-co-pine-songguo-19a51b48)
+
 
 Official CLI, stdio MCP server, TypeScript SDK, and offline WeChat Official Account (微信公众号) Markdown formatter for **[Songguo Board (松果看板)](https://songguo.lzkz.top)** — the unified creator analytics dashboard and content workflow platform for WeChat Official Accounts, Xiaohongshu (小红书), Bilibili (B站), Douyin (抖音), and WeChat Channels (视频号).
 
